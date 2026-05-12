@@ -1,0 +1,438 @@
+{
+  "walls": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 1,
+      "y": 0
+    },
+    {
+      "x": 2,
+      "y": 0
+    },
+    {
+      "x": 3,
+      "y": 0
+    },
+    {
+      "x": 4,
+      "y": 0
+    },
+    {
+      "x": 5,
+      "y": 0
+    },
+    {
+      "x": 6,
+      "y": 0
+    },
+    {
+      "x": 7,
+      "y": 0
+    },
+    {
+      "x": 8,
+      "y": 0
+    },
+    {
+      "x": 9,
+      "y": 0
+    },
+    {
+      "x": 10,
+      "y": 0
+    },
+    {
+      "x": 11,
+      "y": 0
+    },
+    {
+      "x": 12,
+      "y": 0
+    },
+    {
+      "x": 13,
+      "y": 0
+    },
+    {
+      "x": 14,
+      "y": 0
+    },
+    {
+      "x": 15,
+      "y": 0
+    },
+    {
+      "x": 0,
+      "y": 1
+    },
+    {
+      "x": 8,
+      "y": 1
+    },
+    {
+      "x": 0,
+      "y": 2
+    },
+    {
+      "x": 8,
+      "y": 2
+    },
+    {
+      "x": 0,
+      "y": 3
+    },
+    {
+      "x": 8,
+      "y": 3
+    },
+    {
+      "x": 0,
+      "y": 4
+    },
+    {
+      "x": 4,
+      "y": 4
+    },
+    {
+      "x": 8,
+      "y": 4
+    },
+    {
+      "x": 12,
+      "y": 4
+    },
+    {
+      "x": 0,
+      "y": 5
+    },
+    {
+      "x": 4,
+      "y": 5
+    },
+    {
+      "x": 8,
+      "y": 5
+    },
+    {
+      "x": 0,
+      "y": 6
+    },
+    {
+      "x": 4,
+      "y": 6
+    },
+    {
+      "x": 12,
+      "y": 6
+    },
+    {
+      "x": 0,
+      "y": 7
+    },
+    {
+      "x": 4,
+      "y": 7
+    },
+    {
+      "x": 12,
+      "y": 7
+    },
+    {
+      "x": 0,
+      "y": 8
+    },
+    {
+      "x": 4,
+      "y": 8
+    },
+    {
+      "x": 12,
+      "y": 8
+    },
+    {
+      "x": 0,
+      "y": 9
+    },
+    {
+      "x": 4,
+      "y": 9
+    },
+    {
+      "x": 12,
+      "y": 9
+    }
+  ],
+  "tiles": [],
+  "boardTools": [
+    {
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "type": "laser",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 1
+      },
+      "type": "laser",
+      "direction": "west"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "type": "laser",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "type": "laser",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 1
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 1
+      },
+      "type": "laser",
+      "direction": "west"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 2
+      },
+      "type": "laser",
+      "direction": "east"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 2
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "type": "fan",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 4
+      },
+      "type": "fan",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 4
+      },
+      "type": "fan",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 4
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 4
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 4
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "type": "laser",
+      "direction": "east"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 6
+      },
+      "type": "fan",
+      "direction": "north"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 6
+      },
+      "type": "fan",
+      "direction": "north"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 6
+      },
+      "type": "fan",
+      "direction": "north"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 7
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 9
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 9
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "type": "mirror",
+      "direction": "/"
+    }
+  ],
+  "pickupTools": [
+    {
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "type": "hammer"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 6
+      },
+      "type": "hammer"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 6
+      },
+      "type": "hammer"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 6
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "type": "hammer"
+    }
+  ],
+  "toolPanel": [],
+  "spriteStart": {
+    "x": 2,
+    "y": 8
+  },
+  "target": {
+    "x": 14,
+    "y": 8
+  },
+  "title": {
+    "zh": "",
+    "en": "Hammer Time"
+  },
+  "hint": {
+    "zh": "",
+    "en": ""
+  }
+}

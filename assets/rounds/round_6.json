@@ -1,0 +1,297 @@
+﻿{
+    "walls":  [
+                  {
+                      "x":  12,
+                      "y":  0
+                  },
+                  {
+                      "x":  13,
+                      "y":  0
+                  },
+                  {
+                      "x":  14,
+                      "y":  0
+                  },
+                  {
+                      "x":  15,
+                      "y":  0
+                  },
+                  {
+                      "x":  12,
+                      "y":  1
+                  },
+                  {
+                      "x":  13,
+                      "y":  1
+                  },
+                  {
+                      "x":  14,
+                      "y":  1
+                  },
+                  {
+                      "x":  15,
+                      "y":  1
+                  },
+                  {
+                      "x":  12,
+                      "y":  2
+                  },
+                  {
+                      "x":  13,
+                      "y":  2
+                  },
+                  {
+                      "x":  14,
+                      "y":  2
+                  },
+                  {
+                      "x":  15,
+                      "y":  2
+                  },
+                  {
+                      "x":  0,
+                      "y":  5
+                  },
+                  {
+                      "x":  1,
+                      "y":  5
+                  },
+                  {
+                      "x":  2,
+                      "y":  5
+                  },
+                  {
+                      "x":  3,
+                      "y":  5
+                  },
+                  {
+                      "x":  0,
+                      "y":  6
+                  },
+                  {
+                      "x":  1,
+                      "y":  6
+                  },
+                  {
+                      "x":  2,
+                      "y":  6
+                  },
+                  {
+                      "x":  3,
+                      "y":  6
+                  },
+                  {
+                      "x":  0,
+                      "y":  7
+                  },
+                  {
+                      "x":  1,
+                      "y":  7
+                  },
+                  {
+                      "x":  2,
+                      "y":  7
+                  },
+                  {
+                      "x":  3,
+                      "y":  7
+                  },
+                  {
+                      "x":  0,
+                      "y":  8
+                  },
+                  {
+                      "x":  1,
+                      "y":  8
+                  },
+                  {
+                      "x":  2,
+                      "y":  8
+                  },
+                  {
+                      "x":  3,
+                      "y":  8
+                  },
+                  {
+                      "x":  8,
+                      "y":  8
+                  },
+                  {
+                      "x":  0,
+                      "y":  9
+                  },
+                  {
+                      "x":  1,
+                      "y":  9
+                  },
+                  {
+                      "x":  2,
+                      "y":  9
+                  },
+                  {
+                      "x":  3,
+                      "y":  9
+                  },
+                  {
+                      "x":  8,
+                      "y":  9
+                  }
+              ],
+    "tiles":  [
+                  {
+                      "position":  {
+                                       "x":  12,
+                                       "y":  6
+                                   },
+                      "type":  "freeze_plate"
+                  },
+                  {
+                      "position":  {
+                                       "x":  12,
+                                       "y":  7
+                                   },
+                      "type":  "freeze_plate"
+                  },
+                  {
+                      "position":  {
+                                       "x":  12,
+                                       "y":  8
+                                   },
+                      "type":  "freeze_plate"
+                  },
+                  {
+                      "position":  {
+                                       "x":  12,
+                                       "y":  9
+                                   },
+                      "type":  "freeze_plate"
+                  }
+              ],
+    "boardTools":  [
+                       {
+                           "position":  {
+                                            "x":  10,
+                                            "y":  0
+                                        },
+                           "type":  "laser",
+                           "direction":  "south"
+                       },
+                       {
+                           "position":  {
+                                            "x":  0,
+                                            "y":  3
+                                        },
+                           "type":  "laser",
+                           "direction":  "east"
+                       },
+                       {
+                           "position":  {
+                                            "x":  10,
+                                            "y":  5
+                                        },
+                           "type":  "mirror",
+                           "direction":  "/"
+                       },
+                       {
+                           "position":  {
+                                            "x":  12,
+                                            "y":  5
+                                        },
+                           "type":  "laser",
+                           "direction":  "north"
+                       },
+                       {
+                           "position":  {
+                                            "x":  4,
+                                            "y":  6
+                                        },
+                           "type":  "laser",
+                           "direction":  "north"
+                       },
+                       {
+                           "position":  {
+                                            "x":  6,
+                                            "y":  7
+                                        },
+                           "type":  "mirror",
+                           "direction":  "/"
+                       },
+                       {
+                           "position":  {
+                                            "x":  8,
+                                            "y":  7
+                                        },
+                           "type":  "laser",
+                           "direction":  "north"
+                       },
+                       {
+                           "position":  {
+                                            "x":  10,
+                                            "y":  7
+                                        },
+                           "type":  "mirror",
+                           "direction":  "/"
+                       },
+                       {
+                           "position":  {
+                                            "x":  4,
+                                            "y":  9
+                                        },
+                           "type":  "mirror",
+                           "direction":  "\\"
+                       },
+                       {
+                           "position":  {
+                                            "x":  6,
+                                            "y":  9
+                                        },
+                           "type":  "mirror",
+                           "direction":  "/"
+                       }
+                   ],
+    "pickupTools":  [
+                        {
+                            "position":  {
+                                             "x":  2,
+                                             "y":  1
+                                         },
+                            "type":  "mirror",
+                            "direction":  "\\"
+                        },
+                        {
+                            "position":  {
+                                             "x":  1,
+                                             "y":  2
+                                         },
+                            "type":  "mirror",
+                            "direction":  "/"
+                        },
+                        {
+                            "position":  {
+                                             "x":  2,
+                                             "y":  2
+                                         },
+                            "type":  "mirror",
+                            "direction":  "/"
+                        }
+                    ],
+    "toolPanel":  [
+
+                  ],
+    "spriteStart":  {
+                        "x":  1,
+                        "y":  1
+                    },
+    "target":  {
+                   "x":  14,
+                   "y":  8
+               },
+    "title":  {
+                  "zh":  "冰封交火",
+                  "en":  "Frozen Crossfire"
+              },
+    "hint":  {
+                 "zh":  "如果你踏入 Freeze Plate，就会被冻结并且无法移动。在这一关里要尽量避开 Freeze Plate。",
+                 "en":  "Stepping onto a Freeze Plate freezes you in place. Route the beams without ending your move on a Freeze Plate."
+             }
+}

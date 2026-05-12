@@ -1,0 +1,285 @@
+﻿{
+    "walls":  [
+                  {
+                      "x":  13,
+                      "y":  0
+                  },
+                  {
+                      "x":  14,
+                      "y":  0
+                  },
+                  {
+                      "x":  15,
+                      "y":  0
+                  },
+                  {
+                      "x":  13,
+                      "y":  1
+                  },
+                  {
+                      "x":  15,
+                      "y":  1
+                  },
+                  {
+                      "x":  0,
+                      "y":  2
+                  },
+                  {
+                      "x":  1,
+                      "y":  2
+                  },
+                  {
+                      "x":  4,
+                      "y":  2
+                  },
+                  {
+                      "x":  5,
+                      "y":  2
+                  },
+                  {
+                      "x":  9,
+                      "y":  2
+                  },
+                  {
+                      "x":  10,
+                      "y":  2
+                  },
+                  {
+                      "x":  13,
+                      "y":  2
+                  },
+                  {
+                      "x":  15,
+                      "y":  2
+                  },
+                  {
+                      "x":  4,
+                      "y":  3
+                  },
+                  {
+                      "x":  10,
+                      "y":  3
+                  },
+                  {
+                      "x":  12,
+                      "y":  3
+                  },
+                  {
+                      "x":  13,
+                      "y":  3
+                  },
+                  {
+                      "x":  15,
+                      "y":  3
+                  },
+                  {
+                      "x":  10,
+                      "y":  4
+                  },
+                  {
+                      "x":  13,
+                      "y":  4
+                  },
+                  {
+                      "x":  15,
+                      "y":  4
+                  },
+                  {
+                      "x":  4,
+                      "y":  5
+                  },
+                  {
+                      "x":  12,
+                      "y":  5
+                  },
+                  {
+                      "x":  13,
+                      "y":  5
+                  },
+                  {
+                      "x":  4,
+                      "y":  6
+                  },
+                  {
+                      "x":  10,
+                      "y":  6
+                  },
+                  {
+                      "x":  13,
+                      "y":  6
+                  },
+                  {
+                      "x":  14,
+                      "y":  6
+                  },
+                  {
+                      "x":  4,
+                      "y":  7
+                  },
+                  {
+                      "x":  5,
+                      "y":  7
+                  },
+                  {
+                      "x":  9,
+                      "y":  7
+                  },
+                  {
+                      "x":  10,
+                      "y":  7
+                  },
+                  {
+                      "x":  14,
+                      "y":  8
+                  },
+                  {
+                      "x":  15,
+                      "y":  8
+                  }
+              ],
+    "tiles":  [
+
+              ],
+    "boardTools":  [
+                       {
+                           "position":  {
+                                            "x":  0,
+                                            "y":  1
+                                        },
+                           "type":  "laser",
+                           "direction":  "east"
+                       },
+                       {
+                           "position":  {
+                                            "x":  3,
+                                            "y":  1
+                                        },
+                           "type":  "mirror",
+                           "direction":  "\\"
+                       },
+                       {
+                           "position":  {
+                                            "x":  11,
+                                            "y":  3
+                                        },
+                           "type":  "bomb"
+                       },
+                       {
+                           "position":  {
+                                            "x":  14,
+                                            "y":  3
+                                        },
+                           "type":  "bomb"
+                       },
+                       {
+                           "position":  {
+                                            "x":  11,
+                                            "y":  4
+                                        },
+                           "type":  "bomb"
+                       },
+                       {
+                           "position":  {
+                                            "x":  11,
+                                            "y":  5
+                                        },
+                           "type":  "bomb"
+                       },
+                       {
+                           "position":  {
+                                            "x":  15,
+                                            "y":  6
+                                        },
+                           "type":  "bomb"
+                       },
+                       {
+                           "position":  {
+                                            "x":  1,
+                                            "y":  9
+                                        },
+                           "type":  "laser",
+                           "direction":  "north"
+                       },
+                       {
+                           "position":  {
+                                            "x":  11,
+                                            "y":  9
+                                        },
+                           "type":  "mirror",
+                           "direction":  "\\"
+                       },
+                       {
+                           "position":  {
+                                            "x":  14,
+                                            "y":  9
+                                        },
+                           "type":  "bomb"
+                       }
+                   ],
+    "pickupTools":  [
+                        {
+                            "position":  {
+                                             "x":  12,
+                                             "y":  4
+                                         },
+                            "type":  "torch"
+                        },
+                        {
+                            "position":  {
+                                             "x":  0,
+                                             "y":  5
+                                         },
+                            "type":  "torch"
+                        },
+                        {
+                            "position":  {
+                                             "x":  6,
+                                             "y":  6
+                                         },
+                            "type":  "wrench",
+                            "direction":  "counterclockwise"
+                        },
+                        {
+                            "position":  {
+                                             "x":  7,
+                                             "y":  6
+                                         },
+                            "type":  "mirror",
+                            "direction":  "\\"
+                        },
+                        {
+                            "position":  {
+                                             "x":  8,
+                                             "y":  6
+                                         },
+                            "type":  "bomb"
+                        },
+                        {
+                            "position":  {
+                                             "x":  15,
+                                             "y":  9
+                                         },
+                            "type":  "wrench",
+                            "direction":  "clockwise"
+                        }
+                    ],
+    "toolPanel":  [
+
+                  ],
+    "spriteStart":  {
+                        "x":  7,
+                        "y":  4
+                    },
+    "target":  {
+                   "x":  14,
+                   "y":  1
+               },
+    "title":  {
+                  "zh":  "身手敏捷",
+                  "en":  "Agility"
+              },
+    "hint":  {
+                 "zh":  "炸弹爆炸会摧毁附近的物体，包括激光、镜子和其他炸弹。",
+                 "en":  "Exploding bombs destroy nearby objects, including lasers, mirrors, and other bombs."
+             }
+}

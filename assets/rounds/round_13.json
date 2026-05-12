@@ -1,0 +1,559 @@
+{
+  "walls": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 1,
+      "y": 0
+    },
+    {
+      "x": 2,
+      "y": 0
+    },
+    {
+      "x": 3,
+      "y": 0
+    },
+    {
+      "x": 4,
+      "y": 0
+    },
+    {
+      "x": 5,
+      "y": 0
+    },
+    {
+      "x": 6,
+      "y": 0
+    },
+    {
+      "x": 14,
+      "y": 0
+    },
+    {
+      "x": 15,
+      "y": 0
+    },
+    {
+      "x": 3,
+      "y": 1
+    },
+    {
+      "x": 4,
+      "y": 1
+    },
+    {
+      "x": 5,
+      "y": 1
+    },
+    {
+      "x": 1,
+      "y": 2
+    },
+    {
+      "x": 3,
+      "y": 2
+    },
+    {
+      "x": 4,
+      "y": 2
+    },
+    {
+      "x": 10,
+      "y": 2
+    },
+    {
+      "x": 11,
+      "y": 2
+    },
+    {
+      "x": 14,
+      "y": 2
+    },
+    {
+      "x": 15,
+      "y": 2
+    },
+    {
+      "x": 1,
+      "y": 3
+    },
+    {
+      "x": 11,
+      "y": 3
+    },
+    {
+      "x": 1,
+      "y": 4
+    },
+    {
+      "x": 3,
+      "y": 4
+    },
+    {
+      "x": 11,
+      "y": 4
+    },
+    {
+      "x": 1,
+      "y": 5
+    },
+    {
+      "x": 3,
+      "y": 5
+    },
+    {
+      "x": 11,
+      "y": 5
+    },
+    {
+      "x": 1,
+      "y": 6
+    },
+    {
+      "x": 3,
+      "y": 6
+    },
+    {
+      "x": 11,
+      "y": 6
+    },
+    {
+      "x": 1,
+      "y": 7
+    },
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 4,
+      "y": 7
+    },
+    {
+      "x": 10,
+      "y": 7
+    },
+    {
+      "x": 11,
+      "y": 7
+    },
+    {
+      "x": 14,
+      "y": 7
+    },
+    {
+      "x": 15,
+      "y": 7
+    },
+    {
+      "x": 1,
+      "y": 8
+    },
+    {
+      "x": 5,
+      "y": 9
+    },
+    {
+      "x": 6,
+      "y": 9
+    },
+    {
+      "x": 7,
+      "y": 9
+    },
+    {
+      "x": 8,
+      "y": 9
+    },
+    {
+      "x": 9,
+      "y": 9
+    },
+    {
+      "x": 14,
+      "y": 9
+    },
+    {
+      "x": 15,
+      "y": 9
+    }
+  ],
+  "tiles": [
+    {
+      "position": {
+        "x": 7,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 0
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 1
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 2
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 2
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 2
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 3
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "type": "freeze_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 5
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 7
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 8
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 8
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 8
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "type": "heat_plate"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "type": "heat_plate"
+    }
+  ],
+  "boardTools": [
+    {
+      "position": {
+        "x": 0,
+        "y": 1
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 1
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 1
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 2
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 2
+      },
+      "type": "bomb"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "type": "mirror",
+      "direction": "/"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 8
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 8
+      },
+      "type": "bomb"
+    }
+  ],
+  "pickupTools": [
+    {
+      "position": {
+        "x": 15,
+        "y": 1
+      },
+      "type": "torch"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 4
+      },
+      "type": "laser",
+      "direction": "east"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 4
+      },
+      "type": "mirror",
+      "direction": "\\"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "type": "laser",
+      "direction": "south"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 5
+      },
+      "type": "laser",
+      "direction": "west"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 6
+      },
+      "type": "wrench",
+      "direction": "counterclockwise"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 8
+      },
+      "type": "bucket"
+    }
+  ],
+  "toolPanel": [],
+  "spriteStart": {
+    "x": 14,
+    "y": 4
+  },
+  "target": {
+    "x": 0,
+    "y": 6
+  },
+  "title": {
+    "zh": "",
+    "en": ""
+  },
+  "hint": {
+    "zh": "",
+    "en": ""
+  }
+}
